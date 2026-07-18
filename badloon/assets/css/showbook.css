@@ -1,0 +1,28 @@
+.container .book-section{
+    display: flex;
+    padding: 10px;
+}
+.container .book-section .bookinfo{
+    -ms-flex: 0 0 30%;
+    flex: 0 0 30%;
+    max-width: 30%;
+    background-color:#ffffff;
+    border-radius: 5px;
+    height: 400px;
+}
+.container .book-section .book{
+    -ms-flex: 0 0 70%;
+    flex: 0 0 70%;
+    max-width: 70%;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
+.shadow-dark{
+    -webkit-box-shadow: 0 0 20px rgba(48, 46, 77, 0.15);
+    box-shadow: 0 0 20px rgba(48, 46, 77, 0.15);
+}
+
+
+body{
+    direction: ltr;
+  }
